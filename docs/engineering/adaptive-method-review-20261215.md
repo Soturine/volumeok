@@ -20,3 +20,7 @@ Before material discovery, development, audit, correction or promotion inspect a
 ## Research leads (recheck at adoption)
 - https://developer.android.com/training/testing/fundamentals
 - https://www.w3.org/WAI/test-evaluate/
+
+## Worked Android capability and user validation (NOT_RUN)
+
+Inspect approved audio, permission, DND, opt-in and lifecycle contracts, then map supported Android/OEM versions rather than assuming identical APIs. Synthetic state cases: user opted out, DND active, permission revoked, and permitted readiness check. Denial or unknown state must not be treated as verified readiness; no unauthorized volume escalation. Confirm actual UI state and system interaction on an authorized device, with bounded safe audio level/consent where observation is needed. Mock state tests verify logic only. Compare current native API use with a smaller alternative and retain if adequate; recheck official version constraints when material. Record device/API, app revision, permissions, observed notification/audio state, restore behavior and gaps; human usability and physical audio remain separate. [Android testing](https://developer.android.com/training/testing/fundamentals), [W3C evaluation](https://www.w3.org/WAI/test-evaluate/).
